@@ -8,6 +8,8 @@
 		Create
 	</plus-modal-link>
 	<!-- error if using object -->
-	<!-- <plus-modal-link :to="{ name: 'create' }" /> -->
+	<plus-modal-link :to="{ name: 'create' }">
+		create 2
+	</plus-modal-link>
 	<plus-modal-page name="create" />
 </template>
